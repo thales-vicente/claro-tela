@@ -7,6 +7,7 @@ import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
+import androidx.cardview.widget.CardView
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.padding
 import androidx.compose.material3.Scaffold
@@ -14,8 +15,10 @@ import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.tooling.preview.Preview
+import androidx.core.content.ContextCompat
 import com.example.claro_tela.databinding.Tela2Binding
 import com.example.claro_tela.ui.theme.ClarotelaTheme
+import com.google.android.material.card.MaterialCardView
 
 class Tela2Activity : AppCompatActivity() {
     private lateinit var binding: Tela2Binding
@@ -44,11 +47,18 @@ class Tela2Activity : AppCompatActivity() {
 //                }
 //            }
 //        }
+        val materialCardView = findViewById<MaterialCardView>(R.id.cv_card1)
+        materialCardView.setOnClickListener {
+            materialCardView.isChecked = !materialCardView.isChecked
+        }
+
     }
     override fun onCreateOptionsMenu(menu: Menu?): Boolean {
         menuInflater.inflate(R.menu.menu, menu)
         return true
     }
+
+
 }
 
 @Composable

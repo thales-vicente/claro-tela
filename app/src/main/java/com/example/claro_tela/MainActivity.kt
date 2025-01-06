@@ -38,6 +38,9 @@ class MainActivity : AppCompatActivity() {
 
 
 
+
+
+
 //        setContent {
 //            ClarotelaTheme {
 //                Scaffold(modifier = Modifier.fillMaxSize()) { innerPadding ->
@@ -49,5 +52,6 @@ class MainActivity : AppCompatActivity() {
 //            }
 //        }
     }
+
 }
 
