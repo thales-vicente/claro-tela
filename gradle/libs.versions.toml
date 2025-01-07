@@ -8,8 +8,8 @@ espressoCore = "3.5.1"
 lifecycleRuntimeKtx = "2.6.1"
 activityCompose = "1.8.0"
 composeBom = "2024.04.01"
-appcompatVersion = "1.2.0"
-materialVersion = "1.2.1"
+appcompatVersion = "1.7.0"
+materialVersion = "1.12.0"
 constraintLayoutVersion = "2.2.0"
 
 [libraries]
